@@ -1,0 +1,3 @@
+Structured Output by llm can be achieved by pydantic, typeddit and jsonSchema.
+Some models like TinyLama doesn't support structured output. In this case output parsers used.
+Output Parsers also used in structured output llm.
